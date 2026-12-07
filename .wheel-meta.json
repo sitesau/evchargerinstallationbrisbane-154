@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1113,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-154",
+  "project": "home-ev-charger-installation-brisbane-beginner-guide-e4aaec415e",
+  "parent_t1_ref": "evchargerinstallationbrisbane-009",
+  "node_role": "buffer",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "home ev charger installation brisbane beginner guide",
+  "intended_url": "https://aumedia.neocities.org/home-ev-charger-installation-brisbane-beginner-guide-e4aaec415e/",
+  "tier": "T2",
+  "writeback_nonce": "ca0643e423307057",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/home-ev-charger-installation-brisbane-evchargerinstallationbrisbane-009/",
+      "anchor": "more on home ev charger installation brisbane",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
